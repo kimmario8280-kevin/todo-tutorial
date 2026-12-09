@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Claude Code worktree(다른 브랜치 사본)는 검사하지 않음
+    ".claude/worktrees/**",
   ]),
 ]);
 
